@@ -1,0 +1,4 @@
+# Even semester 2026–27
+Source: calendar.pdf, page 1, UG & PG. The importer compares every H cell with the holiday legend and reads the merged break captions against their date columns. Re-run `python3 scripts/import_calendar.py calendar.pdf` with pdfplumber installed after replacing the PDF. Review the grid, year and notes before publishing a new semester.
+
+The Holi Break caption covers March 18–20 and March 22–23. March 22 also has the more specific official holiday reason Holi. March 21 is a Sunday outside the printed columns. January 25 and April 16 are explicitly non-teaching days with no further reason given. MST, EST and answer-sheet viewing are academic events, not holidays. The calendar lists Saturday makeup days on January 30 and April 24. The published timetable excludes Saturdays by project rule; students may record a makeup class privately as an extra.

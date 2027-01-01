@@ -1,0 +1,58 @@
+{
+  "2027-01-15": {
+    "kind": "holiday",
+    "reason": "Birthday of Sri Guru Gobind Singh Ji"
+  },
+  "2027-01-25": {
+    "kind": "non-teaching",
+    "reason": "Non-Teaching"
+  },
+  "2027-01-26": {
+    "kind": "holiday",
+    "reason": "Republic Day"
+  },
+  "2027-02-20": {
+    "kind": "holiday",
+    "reason": "Birthday of Sri Guru Ravidas Ji"
+  },
+  "2027-03-06": {
+    "kind": "holiday",
+    "reason": "Maha Shivratri"
+  },
+  "2027-03-10": {
+    "kind": "holiday",
+    "reason": "Id Ul Fitr"
+  },
+  "2027-03-18": {
+    "kind": "break",
+    "reason": "Holi Break"
+  },
+  "2027-03-19": {
+    "kind": "break",
+    "reason": "Holi Break"
+  },
+  "2027-03-20": {
+    "kind": "break",
+    "reason": "Holi Break"
+  },
+  "2027-03-22": {
+    "kind": "holiday",
+    "reason": "Holi"
+  },
+  "2027-03-23": {
+    "kind": "break",
+    "reason": "Holi Break"
+  },
+  "2027-04-14": {
+    "kind": "holiday",
+    "reason": "Vaisakhi"
+  },
+  "2027-04-15": {
+    "kind": "holiday",
+    "reason": "Ram Navmi"
+  },
+  "2027-04-16": {
+    "kind": "non-teaching",
+    "reason": "Non-Teaching"
+  }
+}
