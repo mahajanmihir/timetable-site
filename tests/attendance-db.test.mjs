@@ -5,15 +5,50 @@ import {PGlite} from '@electric-sql/pglite';
 import {summary} from '../lib/attendance.ts';
 
 test('four marks, untouched classes, and exact target predictions',()=>{
-  const rows=['Present','Absent','Proxy','Cancelled',null].map(status=>({status}));
+  const rows=['Present','Absent','Proxy','Cancelled',null].map(status=>({status,kind:'Lecture'}));
   const result=summary(rows,75);
   assert.equal(result.percent,200/3);
   assert.deepEqual(result.counts,{Present:1,Absent:1,Proxy:1,Cancelled:1});
   assert.equal(result.remaining,1);
-  assert.equal(summary([...rows,{status:'Present'}],75).remaining,0);
+  assert.equal(summary([...rows,{status:'Present',kind:'Lecture'}],75).remaining,0);
   assert.equal(summary(rows,100).remaining,null);
   assert.equal(summary([],75).percent,null);
   assert.equal(summary([],75).remaining,1);
+});
+
+test('weighted attendance: lecture 1, lab 2, tutorial 0.5',()=>{
+  const rows=[
+    {status:'Present',kind:'Lecture'},   // +1 attended
+    {status:'Absent',kind:'Practical'},  // +2 absent
+    {status:'Proxy',kind:'Tutorial'},    // +0.5 attended
+    {status:'Cancelled',kind:'Practical'}, // excluded from total
+    {status:null,kind:'Lecture'},        // untouched
+  ];
+  const result=summary(rows,75);
+  assert.deepEqual(result.counts,{Present:1,Absent:2,Proxy:0.5,Cancelled:2});
+  assert.equal(result.attended,1.5);
+  assert.equal(result.total,3.5);
+  assert.equal(Number(result.percent.toFixed(1)),42.9);
+  assert.equal(result.remaining,4.5); // (75*3.5 - 100*1.5)/25 = 4.5
+  const safe=summary([
+    {status:'Present',kind:'Practical'}, // +2
+    {status:'Present',kind:'Lecture'},   // +1
+    {status:'Absent',kind:'Lecture'},    // +1 -> 3/4 = 75%
+  ],75);
+  assert.equal(safe.percent,75);
+  assert.equal(safe.remaining,0);
+  assert.equal(safe.safeToSkip,0);
+  const ahead=summary([
+    {status:'Present',kind:'Practical'}, // +2
+    {status:'Present',kind:'Practical'}, // +2
+    {status:'Absent',kind:'Lecture'},    // +1 -> 4/5 = 80%
+  ],75);
+  assert.equal(ahead.safeToSkip,0); // (400/75)-5 = 0.333 -> floor to 0.5 = 0
+  const tutSafe=summary([
+    {status:'Present',kind:'Practical'}, // +2
+    {status:'Present',kind:'Practical'}, // +2 -> 4/4 = 100%
+  ],75);
+  assert.equal(tutSafe.safeToSkip,1); // (400/75)-4 = 1.333 -> floor to 0.5 = 1
 });
 
 test('PostgreSQL enforces identity, ownership, holiday and four-status rules',async()=>{

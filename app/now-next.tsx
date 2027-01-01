@@ -1,6 +1,8 @@
-import {useState,useEffect} from 'react';
-import {Dial} from './meridian';
+import type {CSSProperties} from 'react';
+import {MapPin} from 'lucide-react';
 import {events,shiftDate} from '../lib/calendar';
+import {subjectTheme} from './subject-color';
+
 export type Session = {day:string; start:string; end:string; code:string; subject:string; room:string|null; type:string};
 
 const days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
@@ -11,43 +13,98 @@ function minutes(time: string) {
 }
 
 function duration(total: number) {
-  const parts = [
-    [Math.floor(total / 1440), 'day'],
-    [Math.floor(total % 1440 / 60), 'hour'],
-    [total % 60, 'minute'],
-  ] as const;
-  return parts.filter(([n]) => n > 0).map(([n, unit]) => n + ' ' + unit + (n === 1 ? '' : 's')).join(' ');
+  if (total <= 0) return 'now';
+  const d = Math.floor(total / 1440);
+  const h = Math.floor((total % 1440) / 60);
+  const m = total % 60;
+  const parts: string[] = [];
+  if (d) parts.push(`${d}d`);
+  if (h) parts.push(`${h}h`);
+  if (m) parts.push(d || h ? `${m}m` : `${m} min`);
+  return parts.join(' ');
 }
 
-export default function NowNext({sessions, day, time,date}: {date:string; sessions:Session[]; day:string; time:string}) {
-  const [preview,setPreview]=useState<number|null>(null);
-  const [playing,setPlaying]=useState(false);
-  const minute=preview??minutes(time);
-  useEffect(()=>{
-    if(!playing)return;
-    if(minute>=1030){setPlaying(false);return;}
-    const timer=setTimeout(()=>setPreview(Math.min(1030,minute+5)),300);
-    return ()=>clearTimeout(timer);
-  },[playing,minute]);
+export default function NowNext({sessions, day, time, date}: {
+  date:string; sessions:Session[]; day:string; time:string;
+}) {
+  const minute = minutes(time);
   // The import has already joined consecutive slots of the same class.
   const current = sessions.find(s => s.day === day && minutes(s.start) <= minute && minute < minutes(s.end));
   const upcoming = sessions.map(session => {
     let daysAhead = (days.indexOf(session.day) - days.indexOf(day) + 7) % 7;
-    if (!daysAhead && minutes(session.start)<=minute) daysAhead=7;
-    while(events[shiftDate(date,daysAhead)]) daysAhead+=7;
+    if (!daysAhead && minutes(session.start) <= minute) daysAhead = 7;
+    while (events[shiftDate(date, daysAhead)]) daysAhead += 7;
     const delta = daysAhead * 1440 + minutes(session.start) - minute;
     return {session, wait: delta > 0 ? delta : delta + 7 * 1440};
   }).sort((a,b) => a.wait - b.wait)[0];
+
   const featured = current ?? upcoming?.session;
   if (!featured) return null;
-  return <><section aria-label="Now and next" className="livecard"><div className="phase" key={[current?'now':'next',featured.day,featured.start].join('-')}>
-    <strong className="live-label">{current ? 'Now' : 'Next class'}</strong>
-    <h3>{featured.subject}</h3>
-    <p>{featured.day} · {featured.start}–{featured.end} · <b className="room-chip">{featured.room || 'Room unconfirmed'}</b></p>
-    <strong className="countdown" key={minute}>{current ? 'Ends in ' + duration(minutes(current.end) - minute) : 'Starts in ' + duration(upcoming.wait)}</strong>
-    {current && upcoming && <p className="following">Next: {upcoming.session.subject} · {upcoming.session.day} {upcoming.session.start}</p>}
-  </div><Dial day={day} sessions={sessions.filter(s=>s.day===day)} minute={minute}/></section>
-  <div className="playbar"><button onClick={()=>{if(!playing&&(preview===null||minute>=1030))setPreview(480);setPlaying(!playing)}}>{playing?'Pause':'Play the day'}</button>
-  <input type="range" aria-label="Preview time" min="480" max="1030" value={Math.max(480,Math.min(1030,minute))} onChange={e=>{setPlaying(false);setPreview(Number(e.target.value))}}/>
-  {preview!==null?<button onClick={()=>{setPlaying(false);setPreview(null)}}>Return to live</button>:<small>Live IST</small>}</div></>;
+
+  const isNow = Boolean(current);
+  const theme = subjectTheme(featured.code);
+  const progress = current
+    ? Math.min(1, Math.max(0, (minute - minutes(current.start)) / (minutes(current.end) - minutes(current.start))))
+    : 0;
+  const countdownText = current
+    ? 'Ends in ' + duration(minutes(current.end) - minute)
+    : upcoming ? 'Starts in ' + duration(upcoming.wait) : '';
+
+  const cardVars = isNow ? {
+    '--card-bg': theme.liveBg,
+    '--card-ink': theme.liveInk,
+    '--card-muted': theme.liveMuted,
+    '--card-accent': theme.liveAccent,
+  } as CSSProperties : undefined;
+
+  return (
+    <section
+      key={[isNow ? 'now' : 'next', featured.day, featured.start].join('-')}
+      aria-label="Now and next"
+      className={`livecard db-card-pop${isNow ? ' is-now' : ''}`}
+      style={cardVars}
+    >
+      <div className="livecard-top">
+        <strong className="live-label">
+          <span className="live-dot" aria-hidden="true"/>
+          {isNow ? 'In class now' : 'Up next'}
+        </strong>
+        <span className="live-time-chip">{featured.start}–{featured.end}</span>
+      </div>
+
+      <div>
+        <h3>
+          {featured.subject}
+          {isNow && <span className="sketch-underline" aria-hidden="true"/>}
+        </h3>
+        <p className="live-sub">
+          {featured.code} · {featured.type}
+        </p>
+      </div>
+
+      <div className="livecard-mid">
+        <span className="room-chip">
+          <MapPin size={12} aria-hidden="true"/>
+          {featured.room || 'Room unconfirmed'}
+        </span>
+        <strong className="countdown-wrap">
+          <span className="db-digit" key={minute}>{countdownText}</span>
+        </strong>
+      </div>
+
+      {isNow && (
+        <div className="live-progress">
+          <div className="live-track">
+            <div className="live-fill db-bar-fill" style={{transform: `scaleX(${progress})`}}/>
+          </div>
+          <div className="live-foot">
+            <span>{Math.round(progress * 100)}% complete</span>
+            {upcoming
+              ? <span>Next: {upcoming.session.day === day ? upcoming.session.start : upcoming.session.day + ' ' + upcoming.session.start} {upcoming.session.code}</span>
+              : <span>Last class today</span>}
+          </div>
+        </div>
+      )}
+    </section>
+  );
 }
