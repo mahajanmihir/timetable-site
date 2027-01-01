@@ -10,17 +10,15 @@ export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
-  themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#fffdf5' },
-    { media: '(prefers-color-scheme: dark)', color: '#19231f' },
-  ],
+  themeColor: '#fffdf5',
 };
 
+// Light is the initial default; restore the visitor's choice before first paint.
 const themeScript = `(function(){try{var t=localStorage.getItem('daybook.theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();`;
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" data-theme="light" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>

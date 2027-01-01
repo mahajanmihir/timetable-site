@@ -8,9 +8,8 @@ export default function ThemeToggle() {
 
   useEffect(()=>{
     const root=document.documentElement;
-    const saved=root.dataset.theme;
-    const initial=saved?saved==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
-    setDark(initial);
+    // Light is the default unless the visitor chose dark earlier.
+    setDark(root.dataset.theme==='dark');
     setReady(true);
   },[]);
 
@@ -19,6 +18,8 @@ export default function ThemeToggle() {
     setDark(next);
     const value=next?'dark':'light';
     document.documentElement.dataset.theme=value;
+    const meta=document.querySelector('meta[name="theme-color"]');
+    if(meta) meta.setAttribute('content',next?'#19231f':'#fffdf5');
     try { localStorage.setItem('daybook.theme',value); } catch {}
   }
 

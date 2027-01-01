@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
   --desk: #ebe9da;
   --paper: #fffdf5;
   --paper-alt: #f4f1e4;
@@ -27,31 +27,6 @@
   --serif: Georgia, "Palatino Linotype", "Book Antiqua", serif;
   --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --desk: #111815;
-    --paper: #19231f;
-    --paper-alt: #212e28;
-    --ink: #f1f4e6;
-    --quiet: #a6b7a8;
-    --rule: #32443a;
-    --grid: rgba(94, 120, 102, 0.16);
-    --pencil: #f48d9a;
-    --accent-soft: #3a2327;
-    --lab: #6ac2a8;
-    --lab-soft: #1b342d;
-    --tut: #eebc63;
-    --tut-soft: #372d1b;
-    --lec: #8db8e6;
-    --lec-soft: #1d2b3b;
-    --live-bg: #25362e;
-    --live-ink: #faf8ef;
-    --live-muted: #b6c9b8;
-    --live-accent: #f7ba71;
-    --shadow: 0 22px 54px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(255, 255, 255, 0.05);
-  }
 }
 
 :root[data-theme="dark"] {

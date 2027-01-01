@@ -161,3 +161,27 @@ test.describe('laptop and desktop', () => {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(665);
   });
 });
+
+test.describe('theme', () => {
+  test.use({colorScheme: 'dark'});
+
+  test('starts light by default and remembers the person\'s choice', async ({page}) => {
+    await page.goto('/?now=2027-01-04T09:05');
+    // Even when the device is in dark mode, a fresh visit starts light.
+    expect(await page.locator('html').getAttribute('data-theme')).toBe('light');
+    expect(await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--paper').trim())).toBe('#fffdf5');
+
+    await page.getByRole('button', {name: 'Switch to dark mode'}).click();
+    expect(await page.locator('html').getAttribute('data-theme')).toBe('dark');
+    expect(await page.evaluate(() => localStorage.getItem('daybook.theme'))).toBe('dark');
+
+    await page.reload();
+    expect(await page.locator('html').getAttribute('data-theme')).toBe('dark');
+    await expect(page.getByRole('button', {name: 'Switch to light mode'})).toBeVisible();
+
+    await page.getByRole('button', {name: 'Switch to light mode'}).click();
+    await page.reload();
+    expect(await page.locator('html').getAttribute('data-theme')).toBe('light');
+    expect(await page.evaluate(() => localStorage.getItem('daybook.theme'))).toBe('light');
+  });
+});
