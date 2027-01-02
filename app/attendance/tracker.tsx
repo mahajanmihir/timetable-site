@@ -1,5 +1,5 @@
 'use client';
-import {type CSSProperties,useEffect,useRef,useState} from 'react';
+import {type CSSProperties,type ReactNode,useEffect,useRef,useState} from 'react';
 import {classWeight,formatUnits,statuses,summary,type RecordItem,type Status} from '../../lib/attendance';
 import {events,indiaDate,weekday} from '../../lib/calendar';
 import {BATCH_EVENT,savedBatch} from '../batch-switcher';
@@ -34,8 +34,8 @@ const statusColors = (status:Status) => {
 
 const markLabel = (status:Status) => status === 'Cancelled' ? 'Cancel' : status;
 
-export default function Tracker({batches,initial,initialTarget,today:initialDay}:{
-  batches:Batch[]; initial:RecordItem[]; initialTarget:number; today:string;
+export default function Tracker({batches,initial,initialTarget,today:initialDay,account}:{
+  batches:Batch[]; initial:RecordItem[]; initialTarget:number; today:string; account?:ReactNode;
 }) {
   const [today,setToday]=useState(initialDay);
   const [batch,setBatch]=useState('');
@@ -201,6 +201,7 @@ export default function Tracker({batches,initial,initialTarget,today:initialDay}
           </section>
         </>
       )}
+      {account}
       </div>
 
       <div className="desk-main">
@@ -210,6 +211,7 @@ export default function Tracker({batches,initial,initialTarget,today:initialDay}
 
       {group && (
         <>
+          <h2 className="timeline-title">Class register</h2>
           <div className="day-tools">
             <label>
               Date

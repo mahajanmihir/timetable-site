@@ -41,7 +41,7 @@ export default async function Attendance({searchParams}:{searchParams:Promise<{s
   }));
 
   return (
-    <div className="app-shell">
+    <div className="app-shell landscape-timetable attendance-page">
       <header className="topbar">
         <Link href="/" className="brand">
           <span className="brand-badge" aria-hidden="true"><NotebookPen size={16}/></span>
@@ -53,37 +53,39 @@ export default async function Attendance({searchParams}:{searchParams:Promise<{s
         </div>
       </header>
 
-      <main className="sheet attendance">
-        {user ? (
-          <>
-            <div className="account">
-              <span>{user.email}</span>
-              <form action="/auth/logout" method="post">
-                <button type="submit">Sign out</button>
-              </form>
-            </div>
-            {failed
-              ? <p role="alert">Attendance could not load. Refresh to try again.</p>
-              : <Tracker batches={batches} initial={records} initialTarget={target} today={indiaDate()}/>}
-          </>
+      <main className="sheet timeline-sheet attendance">
+        {user && !failed ? (
+          <Tracker batches={batches} initial={records} initialTarget={target} today={indiaDate()}
+            account={
+              <div className="account">
+                <span>{user.email}</span>
+                <form action="/auth/logout" method="post">
+                  <button type="submit">Sign out</button>
+                </form>
+              </div>
+            }/>
         ) : (
-          <>
+          <div className="desk-main attendance-solo">
             <section className="cover">
               <div>
                 <p className="cover-date">Weighted · Lec 1 · Lab 2 · Tut 0.5</p>
                 <h1>Attendance</h1>
               </div>
             </section>
-            <section className="signin-card">
-              <p>Use your Google account to keep a private attendance record. Lectures count 1, labs count 2, and tutorials count 0.5.</p>
-              {(await searchParams).signin === 'failed' && (
-                <p role="alert">Sign-in failed. Try your verified Google account.</p>
-              )}
-              {configured()
-                ? <a className="primary db-tap" href="/auth/login">Continue with Google</a>
-                : <p>Google sign-in is awaiting Supabase setup.</p>}
-            </section>
-          </>
+            {user ? (
+              <p role="alert">Attendance could not load. Refresh to try again.</p>
+            ) : (
+              <section className="signin-card">
+                <p>Use your Google account to keep a private attendance record. Lectures count 1, labs count 2, and tutorials count 0.5.</p>
+                {(await searchParams).signin === 'failed' && (
+                  <p role="alert">Sign-in failed. Try your verified Google account.</p>
+                )}
+                {configured()
+                  ? <a className="primary db-tap" href="/auth/login">Continue with Google</a>
+                  : <p>Google sign-in is awaiting Supabase setup.</p>}
+              </section>
+            )}
+          </div>
         )}
       </main>
 
