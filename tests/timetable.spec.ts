@@ -185,3 +185,20 @@ test.describe('theme', () => {
     expect(await page.evaluate(() => localStorage.getItem('daybook.theme'))).toBe('light');
   });
 });
+
+test('downloads the selected batch as a full resolution weekly PNG', async ({page}) => {
+  await page.goto('/?now=2027-01-04T08:40');
+  for (const code of ['1B17', '1X24']) {
+    await pickBatch(page, code);
+    const pending = page.waitForEvent('download');
+    await page.getByRole('button', {name:'Download as PNG'}).click();
+    const download = await pending;
+    expect(download.suggestedFilename()).toBe(code + '-weekly-timetable.png');
+    const stream = await download.createReadStream();
+    const chunks = [];
+    for await (const chunk of stream!) chunks.push(chunk);
+    const png = Buffer.concat(chunks);
+    expect(png.subarray(1, 4).toString()).toBe('PNG');
+    expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([4000, 2364]);
+  }
+});

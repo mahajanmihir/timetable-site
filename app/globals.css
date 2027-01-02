@@ -2152,3 +2152,13 @@ body:has(.landscape-timetable)::before {
   @keyframes day-slide { from { opacity: 0; transform: translateX(calc(var(--dir, 1) * 24px)); } }
   @keyframes ring-fill { from { stroke-dashoffset: 150.8px; } }
 }
+
+.timeline-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.download-timetable {
+  min-height: 44px; padding: 6px 12px; border: 1px solid var(--rule);
+  border-radius: 12px; background: var(--paper-alt); color: var(--ink);
+  font-size: 13px; font-weight: 600; line-height: 1.2;
+  text-decoration: underline 1px color-mix(in srgb, currentColor 55%, transparent);
+  text-underline-offset: 3px;
+}
+.download-timetable:hover { border-color: var(--pencil); }

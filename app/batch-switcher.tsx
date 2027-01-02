@@ -47,10 +47,10 @@ export default function BatchSwitcher({batches}:{batches:BatchOption[]}) {
   const filtered = useMemo(() => {
     const q = search.trim().toUpperCase();
     const unique = Array.from(new Map(batches.map(b => [b.tutorialGroup, b])).values());
-    if (!q) return unique.slice(0, 36);
+    if (!q) return unique;
     return unique.filter(b =>
       b.tutorialGroup.includes(q) || b.lectureGroup.includes(q) || b.practicalBatch.includes(q)
-    ).slice(0, 36);
+    );
   }, [batches, search]);
 
   function pick(group: BatchOption) {

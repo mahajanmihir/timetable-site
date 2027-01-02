@@ -7,6 +7,7 @@ import {events,indiaDate,shiftDate,weekday} from '../lib/calendar';
 import {removeRecord,saveRecord} from './attendance/actions';
 import BatchSwitcher,{BATCH_EVENT,savedBatch,type BatchOption} from './batch-switcher';
 import {subjectColor} from './subject-color';
+import {downloadTimetable} from './timetable-png';
 import BottomNav from './bottom-nav';
 import HolidayNotice from './holiday-notice';
 import NowNext, {type Session} from './now-next';
@@ -291,7 +292,12 @@ export default function Timetable({batches,timezone,records,author}:{
         </div>
 
         <div className="desk-main">
-        {batch && <h2 className="timeline-title">Class timeline</h2>}
+        {batch && <div className="timeline-heading">
+          <h2 className="timeline-title">Class timeline</h2>
+          <button className="download-timetable" type="button" onClick={() =>
+            downloadTimetable(batch.tutorialGroup, batch.sessions).catch(() => showToast('Could not download the timetable. Please try again.'))
+          }>Download as PNG</button>
+        </div>}
         {!batch && (
           <div className="empty">
             <span>Pick your batch from the chip in the top bar to see today and the week.</span>
