@@ -37,7 +37,7 @@ test('weekend empty state leads to the weekly timetable', async ({page}) => {
   await expect(page.getByText('No matching batches found.')).toBeVisible();
   await page.getByLabel('Search batch').fill('1A17');
   await page.locator('.batch-grid').getByRole('button',{name:'1A17',exact:true}).click();
-  await expect(page.getByText('No classes scheduled for Saturday.')).toBeVisible();
+  await expect(page.getByText('No classes today')).toBeVisible();
   await page.getByRole('button',{name:'View the week'}).click();
   await expect(page.locator('.pill-switch.cols-5 button')).toHaveCount(5);
 });

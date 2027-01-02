@@ -2111,3 +2111,44 @@ body:has(.landscape-timetable)::before {
 @media (min-width: 640px) {
   .attendance-page .cover h1 { font-size: clamp(28px, 3.6vw, 38px); }
 }
+
+/* Now line and finished classes */
+.now-line { display: flex; align-items: center; gap: 8px; color: var(--pencil); font: 700 11px var(--mono); }
+.now-line::before, .now-line::after { content: ""; height: 2px; background: var(--pencil); border-radius: 2px; }
+.now-line::before { width: 14px; }
+.now-line::after { flex: 1; }
+.row-card.is-past:not(.is-open) { opacity: 0.48; }
+
+/* Empty day */
+.empty.empty-day { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.empty-day strong { font-size: 20px; color: var(--ink); }
+.next-class { display: flex; flex-direction: column; gap: 3px; width: 100%; padding: 12px; border: 1px solid var(--rule); border-radius: 14px; }
+.next-class span { color: var(--ink); font-weight: 650; }
+
+/* Attendance status */
+:root { --level-safe: #3f9a5c; --level-near: #d08a12; --level-low: #cf4455; --level-none: var(--rule); }
+.level-badge { align-self: flex-start; display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; white-space: nowrap; }
+.level-badge.safe { background: #d6ecd0; color: #1e4617; }
+.level-badge.near { background: #ffebb8; color: #624200; }
+.level-badge.low { background: #f8d6db; color: #781f2c; }
+.level-badge.none { border: 1px solid var(--rule); color: var(--quiet); }
+.att-score { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+.att-score .level-badge { align-self: flex-end; }
+.meter-fill.safe { background: var(--level-safe); }
+.meter-fill.near { background: var(--level-near); }
+.meter-fill.low { background: var(--level-low); }
+
+/* Calmer landscape on phones */
+@media (max-width: 639px) {
+  body:has(.landscape-timetable)::before {
+    background: linear-gradient(rgb(8 16 14 / .5), rgb(8 16 14 / .5)), #315a70 url("/daybook-landscape.png") center 51% / cover no-repeat;
+  }
+}
+
+/* Gentle motion, off when the device asks for reduced motion */
+@media (prefers-reduced-motion: no-preference) {
+  .day-slide { animation: day-slide .24s ease-out; }
+  .db-ring-arc { animation: ring-fill .7s ease-out; transition: stroke-dashoffset .5s ease, stroke .3s; }
+  @keyframes day-slide { from { opacity: 0; transform: translateX(calc(var(--dir, 1) * 24px)); } }
+  @keyframes ring-fill { from { stroke-dashoffset: 150.8px; } }
+}

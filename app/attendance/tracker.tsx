@@ -32,6 +32,12 @@ const statusColors = (status:Status) => {
   return {bg:'#dde5e9', fg:'#324856', bd:'#93a6b2'};
 };
 
+const level = (percent:number|null, target:number) =>
+  percent===null ? {name:'none',label:'No marks'}
+  : percent<target ? {name:'low',label:'Below target'}
+  : percent<target+5 ? {name:'near',label:'Close to target'}
+  : {name:'safe',label:'Safe'};
+
 const markLabel = (status:Status) => status === 'Cancelled' ? 'Cancel' : status;
 
 export default function Tracker({batches,initial,initialTarget,today:initialDay,account}:{
@@ -118,6 +124,7 @@ export default function Tracker({batches,initial,initialTarget,today:initialDay,
   const ringC=2*Math.PI*ringR;
   const ringOffset=ringC-(Math.min(100,Math.max(0,overallPct))/100)*ringC;
   const overallGood=overall.percent===null || overall.percent>=target;
+  const overallLevel=level(overall.percent,target);
 
   return (
     <>
@@ -162,7 +169,7 @@ export default function Tracker({batches,initial,initialTarget,today:initialDay,
                 cy="32"
                 r={ringR}
                 fill="none"
-                stroke={overallGood?'var(--lab)':'var(--pencil)'}
+                stroke={`var(--level-${overallLevel.name})`}
                 strokeWidth="6"
                 strokeLinecap="round"
                 transform="rotate(-90 32 32)"
@@ -180,6 +187,7 @@ export default function Tracker({batches,initial,initialTarget,today:initialDay,
               </text>
             </svg>
             <div className="summary-info">
+              <span className={`level-badge ${overallLevel.name}`}>{overallLevel.label}</span>
               <p className="summary-title">
                 {overall.percent===null
                   ? 'Start marking classes'
@@ -192,7 +200,7 @@ export default function Tracker({batches,initial,initialTarget,today:initialDay,
               </p>
               <div className="meter">
                 <div
-                  className={`meter-fill db-bar-fill${overallGood?'':' is-low'}`}
+                  className={`meter-fill db-bar-fill ${overallLevel.name}`}
                   style={{transform:`scaleX(${Math.min(1,overallPct/100)})`}}
                 />
                 <div className="meter-target" style={{left:`${target}%`}} title={`${target}% goal`}/>
@@ -307,7 +315,7 @@ export default function Tracker({batches,initial,initialTarget,today:initialDay,
             <div className="att-list">
               {Array.from(subjects,([code,name],idx)=>{
                 const stat=summary(own.filter(r=>r.code===code && (r.extra || !events[r.day])),target);
-                const isGood=stat.percent===null || stat.percent>=target;
+                const state=level(stat.percent,target);
                 return (
                   <article
                     key={code}
@@ -319,13 +327,14 @@ export default function Tracker({batches,initial,initialTarget,today:initialDay,
                         <small>{code}</small>
                         <h3>{name}</h3>
                       </div>
-                      <span className={`att-pct${isGood?'':' is-low'}`}>
-                        {stat.percent===null?'—':stat.percent.toFixed(0)+'%'}
+                      <span className="att-score">
+                        <span className="att-pct">{stat.percent===null?'—':stat.percent.toFixed(0)+'%'}</span>
+                        <span className={`level-badge ${state.name}`}>{state.label}</span>
                       </span>
                     </div>
                     <div className="meter">
                       <div
-                        className={`meter-fill db-bar-fill${isGood?'':' is-low'}`}
+                        className={`meter-fill db-bar-fill ${state.name}`}
                         style={{transform:`scaleX(${Math.min(1,(stat.percent??0)/100)})`}}
                       />
                       <div className="meter-target" style={{left:`${target}%`}}/>

@@ -58,6 +58,7 @@ export default function Timetable({batches,timezone,records,author}:{
   const [marks,setMarks] = useState<RecordItem[]>(records);
   const [toast,setToast] = useState<Toast|null>(null);
   const [toastKey,setToastKey] = useState(0);
+  const [slide,setSlide] = useState(1);
   const [busy,setBusy] = useState(false);
   const toastTimer = useRef<ReturnType<typeof setTimeout>|null>(null);
 
@@ -142,6 +143,9 @@ export default function Timetable({batches,timezone,records,author}:{
 
   function renderRows(sessions: Session[], day: string, animate: boolean) {
     const isTodaySection = !week && day === today;
+    const live = day === today && (!week || focusDate === date);
+    const nowIndex = live ? sessions.findIndex(s => toMinutes(s.end) > currentMinute) : -1;
+    const nowLine = <div className="now-line"><span>Now · {currentTime}</span></div>;
     return (
       <div className="rows-stack class-timeline">
         {sessions.map((s, sIdx) => {
@@ -149,8 +153,8 @@ export default function Timetable({batches,timezone,records,author}:{
           const endM = toMinutes(s.end);
           const dur = endM - startM;
           const isDouble = dur >= 90;
-          const isPast = isTodaySection && currentMinute >= endM;
-          const isNow = isTodaySection && currentMinute >= startM && currentMinute < endM;
+          const isPast = live && currentMinute >= endM;
+          const isNow = live && currentMinute >= startM && currentMinute < endM;
           const rowPct = isNow ? Math.min(100, Math.max(0, ((currentMinute - startM) / dur) * 100)) : 0;
           const rowKey = `${id}-${day}-${s.start}`;
           const isOpen = expandedKey === rowKey;
@@ -168,6 +172,7 @@ export default function Timetable({batches,timezone,records,author}:{
                   <span>Free · {formatGap(gap)}</span>
                 </div>
               )}
+              {sIdx === nowIndex && nowLine}
               <article
                 className={`row-card ${s.type.toLowerCase()}${isDouble ? ' is-double' : ''}${isNow ? ' is-now' : ''}${isPast ? ' is-past' : ''}${isOpen ? ' is-open' : ''}${animate ? ' db-stagger' : ''}`}
                 style={{'--i': sIdx, '--subject-accent': subjectColor(s.code)} as CSSProperties}
@@ -228,9 +233,21 @@ export default function Timetable({batches,timezone,records,author}:{
             </div>
           );
         })}
+        {live && sessions.length > 0 && nowIndex === -1 && nowLine}
       </div>
     );
   }
+
+  // First class on the next teaching day, skipping holidays.
+  const nextClass = (() => {
+    if (!batch || !date) return null;
+    for (let i = 1; i <= 14; i++) {
+      const day = shiftDate(date, i);
+      const first = events[day] ? undefined : batch.sessions.find(s => s.day === weekday(day));
+      if (first) return {...first, date: day};
+    }
+    return null;
+  })();
 
   const singleDaySessions = batch && week
     ? batch.sessions.filter(s => s.day === focusDay)
@@ -299,7 +316,7 @@ export default function Timetable({batches,timezone,records,author}:{
                   type="button"
                   className="day-pill-btn db-tap"
                   aria-pressed={focusDay === d}
-                  onClick={() => { setFocusDay(d); setExpandedKey(null); }}
+                  onClick={() => { setSlide(weekdays.indexOf(d) >= dayIndex ? 1 : -1); setFocusDay(d); setExpandedKey(null); }}
                 >
                   <span>{shortDay[d]}</span>
                   <small>{count}</small>
@@ -310,7 +327,7 @@ export default function Timetable({batches,timezone,records,author}:{
         )}
 
         {batch && week && (
-          <section className="schedule" key={id + focusDay}>
+          <section className="schedule day-slide" key={id + focusDay} style={{'--dir': slide} as CSSProperties}>
             {focusClosure
               ? <div className="empty">{focusClosure.reason}</div>
               : singleDaySessions.length
@@ -333,8 +350,15 @@ export default function Timetable({batches,timezone,records,author}:{
                       </div>
                       {sessions.length
                         ? renderRows(sessions, today, true)
-                        : <div className="empty">
-                            <span>No classes scheduled for {today}.</span>
+                        : <div className="empty empty-day">
+                            <strong>No classes today</strong>
+                            {nextClass && (
+                              <div className="next-class">
+                                <small>Next: {weekday(nextClass.date)} · {nextClass.start}</small>
+                                <span>{nextClass.subject}</span>
+                                <small>{nextClass.code} · {nextClass.type} · {nextClass.room || 'Room unconfirmed'}</small>
+                              </div>
+                            )}
                             <button type="button" onClick={() => setWeek(true)}>View the week →</button>
                           </div>}
                     </>
