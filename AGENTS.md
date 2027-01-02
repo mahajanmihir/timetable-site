@@ -35,6 +35,8 @@ UPH013 Physics
 UES102 Manufacturing Processes
 UES101 Engineering Drawing
 UMA023 Differential Equations and Linear Algebra
+UAI201 Programming Essentials for AI and ML
+UES012 Engineering Materials
 
 # Data checks (must pass)
 - 1B17 Monday 08:50: UCB009 lecture.
@@ -44,6 +46,7 @@ UMA023 Differential Equations and Linear Algebra
 - 1A17 Friday 13:50-15:30: UPH013 practical, G325.
 
 # Design
+Use [the interactive layout guide](docs/interactive-layout-guide.md) for future Daybook UI work. Apply its responsive layout, typography, interaction states and motion guidance to the timetable and attendance screens. Use its marketing-specific sections only when designing a landing page.
 Own visual identity. No purple gradients or generic hero section.
 Short, smooth animations; respect reduced-motion. Dark and light mode.
 

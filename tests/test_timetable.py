@@ -40,7 +40,7 @@ class TimetableTests(unittest.TestCase):
             self.assertEqual(data["lectureGroup"], batch[:-1])
             number = ord(batch[-1]) - ord("A") + 1
             self.assertEqual(data["tutorialGroup"], batch[:-1] + str(number))
-        excluded = {b for b in self.raw if b.startswith(("1B5", "1G", "1J", "1R", "1X"))}
+        excluded = {b for b in self.raw if b.startswith(("1B5", "1G", "1J", "1R"))}
         self.assertEqual({b["practicalBatch"] for b in self.by_group.values()}, self.raw.keys() - excluded)
         self.assertEqual(len(self.by_group), len(self.saved["batches"]))
 

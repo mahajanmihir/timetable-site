@@ -13016,6 +13016,2230 @@
       ]
     },
     {
+      "lectureGroup": "1X1",
+      "tutorialGroup": "1X11",
+      "practicalBatch": "1X1A",
+      "sheet": "FIRST YEAR A",
+      "sessions": [
+        {
+          "day": "Monday",
+          "start": "09:40",
+          "end": "10:30",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI12"
+          ]
+        },
+        {
+          "day": "Monday",
+          "start": "10:30",
+          "end": "11:20",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI14"
+          ]
+        },
+        {
+          "day": "Monday",
+          "start": "11:20",
+          "end": "12:10",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Tutorial",
+          "room": "E310",
+          "sourceCells": [
+            "DI16"
+          ]
+        },
+        {
+          "day": "Monday",
+          "start": "12:10",
+          "end": "13:00",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Tutorial",
+          "room": "E310",
+          "sourceCells": [
+            "DI18"
+          ]
+        },
+        {
+          "day": "Monday",
+          "start": "13:50",
+          "end": "15:30",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Tutorial",
+          "room": "F311",
+          "sourceCells": [
+            "DI22",
+            "DI24"
+          ]
+        },
+        {
+          "day": "Monday",
+          "start": "15:30",
+          "end": "17:10",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Practical",
+          "room": "W/SHOP",
+          "sourceCells": [
+            "DI26",
+            "DI28"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "14:40",
+          "end": "15:30",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI52"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "15:30",
+          "end": "16:20",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI54"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "16:20",
+          "end": "17:10",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI56"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "11:20",
+          "end": "13:00",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Practical",
+          "room": "G325",
+          "sourceCells": [
+            "DI72",
+            "DI74"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "13:50",
+          "end": "15:30",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Practical",
+          "room": "PL-3(L010)",
+          "sourceCells": [
+            "DI78",
+            "DI80"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "15:30",
+          "end": "16:20",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI82"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "16:20",
+          "end": "17:10",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI84"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "13:00",
+          "end": "13:50",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI104"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "13:50",
+          "end": "14:40",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI106"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "14:40",
+          "end": "15:30",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI108"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "15:30",
+          "end": "17:10",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Practical",
+          "room": "C309",
+          "sourceCells": [
+            "DI110",
+            "DI112"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "09:40",
+          "end": "10:30",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DI124"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "10:30",
+          "end": "11:20",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DI126"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "11:20",
+          "end": "12:10",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI128"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "12:10",
+          "end": "13:00",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI130"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "13:50",
+          "end": "15:30",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Practical",
+          "room": "CED CAD(CD119)",
+          "sourceCells": [
+            "DI134",
+            "DI136"
+          ]
+        }
+      ]
+    },
+    {
+      "lectureGroup": "1X1",
+      "tutorialGroup": "1X12",
+      "practicalBatch": "1X1B",
+      "sheet": "FIRST YEAR A",
+      "sessions": [
+        {
+          "day": "Monday",
+          "start": "09:40",
+          "end": "10:30",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI12"
+          ]
+        },
+        {
+          "day": "Monday",
+          "start": "10:30",
+          "end": "11:20",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI14"
+          ]
+        },
+        {
+          "day": "Monday",
+          "start": "11:20",
+          "end": "13:00",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Practical",
+          "room": "CED CAD(CD119)",
+          "sourceCells": [
+            "DK16",
+            "DK18"
+          ]
+        },
+        {
+          "day": "Monday",
+          "start": "15:30",
+          "end": "17:10",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Practical",
+          "room": "W/SHOP",
+          "sourceCells": [
+            "DI26",
+            "DI28"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "14:40",
+          "end": "15:30",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI52"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "15:30",
+          "end": "16:20",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI54"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "16:20",
+          "end": "17:10",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI56"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "11:20",
+          "end": "13:00",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Tutorial",
+          "room": "F312",
+          "sourceCells": [
+            "DK72",
+            "DK74"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "15:30",
+          "end": "16:20",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI82"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "16:20",
+          "end": "17:10",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI84"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "09:40",
+          "end": "11:20",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Practical",
+          "room": "PL-4(L011)",
+          "sourceCells": [
+            "DK96",
+            "DK98"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "13:00",
+          "end": "13:50",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI104"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "13:50",
+          "end": "14:40",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI106"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "14:40",
+          "end": "15:30",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI108"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "15:30",
+          "end": "16:20",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Tutorial",
+          "room": "E312",
+          "sourceCells": [
+            "DK110"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "16:20",
+          "end": "17:10",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Tutorial",
+          "room": "E312",
+          "sourceCells": [
+            "DK112"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "09:40",
+          "end": "10:30",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DI124"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "10:30",
+          "end": "11:20",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DI126"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "11:20",
+          "end": "12:10",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI128"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "12:10",
+          "end": "13:00",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI130"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "13:50",
+          "end": "15:30",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Practical",
+          "room": "C309",
+          "sourceCells": [
+            "DK134",
+            "DK136"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "15:30",
+          "end": "17:10",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Practical",
+          "room": "G310",
+          "sourceCells": [
+            "DK138",
+            "DK140"
+          ]
+        }
+      ]
+    },
+    {
+      "lectureGroup": "1X1",
+      "tutorialGroup": "1X13",
+      "practicalBatch": "1X1C",
+      "sheet": "FIRST YEAR A",
+      "sessions": [
+        {
+          "day": "Monday",
+          "start": "09:40",
+          "end": "10:30",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI12"
+          ]
+        },
+        {
+          "day": "Monday",
+          "start": "10:30",
+          "end": "11:20",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI14"
+          ]
+        },
+        {
+          "day": "Monday",
+          "start": "11:20",
+          "end": "13:00",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Practical",
+          "room": "G325",
+          "sourceCells": [
+            "DM16",
+            "DM18"
+          ]
+        },
+        {
+          "day": "Monday",
+          "start": "15:30",
+          "end": "17:10",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Practical",
+          "room": "W/SHOP",
+          "sourceCells": [
+            "DI26",
+            "DI28"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "09:40",
+          "end": "11:20",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Practical",
+          "room": "CED CAD(CD119)",
+          "sourceCells": [
+            "DM40",
+            "DM42"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "14:40",
+          "end": "15:30",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI52"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "15:30",
+          "end": "16:20",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI54"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "16:20",
+          "end": "17:10",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI56"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "11:20",
+          "end": "13:00",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Practical",
+          "room": "L003",
+          "sourceCells": [
+            "DM72",
+            "DM74"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "13:50",
+          "end": "15:30",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Tutorial",
+          "room": "F312",
+          "sourceCells": [
+            "DM78",
+            "DM80"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "15:30",
+          "end": "16:20",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI82"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "16:20",
+          "end": "17:10",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI84"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "13:00",
+          "end": "13:50",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI104"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "13:50",
+          "end": "14:40",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI106"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "14:40",
+          "end": "15:30",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI108"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "15:30",
+          "end": "16:20",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Tutorial",
+          "room": "T302",
+          "sourceCells": [
+            "DM110"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "16:20",
+          "end": "17:10",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Tutorial",
+          "room": "T302",
+          "sourceCells": [
+            "DM112"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "09:40",
+          "end": "10:30",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DI124"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "10:30",
+          "end": "11:20",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DI126"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "11:20",
+          "end": "12:10",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI128"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "12:10",
+          "end": "13:00",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI130"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "13:50",
+          "end": "15:30",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Practical",
+          "room": "B223",
+          "sourceCells": [
+            "DM134",
+            "DM136"
+          ]
+        }
+      ]
+    },
+    {
+      "lectureGroup": "1X1",
+      "tutorialGroup": "1X14",
+      "practicalBatch": "1X1D",
+      "sheet": "FIRST YEAR A",
+      "sessions": [
+        {
+          "day": "Monday",
+          "start": "09:40",
+          "end": "10:30",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI12"
+          ]
+        },
+        {
+          "day": "Monday",
+          "start": "10:30",
+          "end": "11:20",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI14"
+          ]
+        },
+        {
+          "day": "Monday",
+          "start": "11:20",
+          "end": "13:00",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Practical",
+          "room": "G310",
+          "sourceCells": [
+            "DO16",
+            "DO18"
+          ]
+        },
+        {
+          "day": "Monday",
+          "start": "15:30",
+          "end": "17:10",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Practical",
+          "room": "W/SHOP",
+          "sourceCells": [
+            "DI26",
+            "DI28"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "14:40",
+          "end": "15:30",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI52"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "15:30",
+          "end": "16:20",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI54"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "16:20",
+          "end": "17:10",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI56"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "13:50",
+          "end": "15:30",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Practical",
+          "room": "CED CAD(CD119)",
+          "sourceCells": [
+            "DO78",
+            "DO80"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "15:30",
+          "end": "16:20",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI82"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "16:20",
+          "end": "17:10",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI84"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "08:00",
+          "end": "09:40",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Tutorial",
+          "room": "F312",
+          "sourceCells": [
+            "DO92",
+            "DO94"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "13:00",
+          "end": "13:50",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI104"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "13:50",
+          "end": "14:40",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI106"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "14:40",
+          "end": "15:30",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI108"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "15:30",
+          "end": "17:10",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Practical",
+          "room": "B109",
+          "sourceCells": [
+            "DO110",
+            "DO112"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "08:00",
+          "end": "09:40",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Practical",
+          "room": "PL-4L011)",
+          "sourceCells": [
+            "DO120",
+            "DO122"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "09:40",
+          "end": "10:30",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DI124"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "10:30",
+          "end": "11:20",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DI126"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "11:20",
+          "end": "12:10",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI128"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "12:10",
+          "end": "13:00",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DI130"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "13:50",
+          "end": "14:40",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Tutorial",
+          "room": "E310",
+          "sourceCells": [
+            "DO134"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "14:40",
+          "end": "15:30",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Tutorial",
+          "room": "E310",
+          "sourceCells": [
+            "DO136"
+          ]
+        }
+      ]
+    },
+    {
+      "lectureGroup": "1X2",
+      "tutorialGroup": "1X21",
+      "practicalBatch": "1X2A",
+      "sheet": "FIRST YEAR A",
+      "sessions": [
+        {
+          "day": "Monday",
+          "start": "09:40",
+          "end": "11:20",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Practical",
+          "room": "PL4(L011)",
+          "sourceCells": [
+            "DQ12",
+            "DQ14"
+          ]
+        },
+        {
+          "day": "Monday",
+          "start": "13:50",
+          "end": "15:30",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Tutorial",
+          "room": "F312",
+          "sourceCells": [
+            "DQ22",
+            "DQ24"
+          ]
+        },
+        {
+          "day": "Monday",
+          "start": "15:30",
+          "end": "17:10",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Practical",
+          "room": "G312",
+          "sourceCells": [
+            "DQ26",
+            "DQ28"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "09:40",
+          "end": "10:30",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DQ40"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "10:30",
+          "end": "11:20",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DQ42"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "11:20",
+          "end": "12:10",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DQ44"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "12:10",
+          "end": "13:00",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DQ46"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "08:00",
+          "end": "08:50",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Tutorial",
+          "room": "E312",
+          "sourceCells": [
+            "DQ64"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "08:50",
+          "end": "09:40",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Tutorial",
+          "room": "E312",
+          "sourceCells": [
+            "DQ66"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "13:00",
+          "end": "13:50",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ76"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "13:50",
+          "end": "14:40",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ78"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "14:40",
+          "end": "15:30",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ80"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "08:00",
+          "end": "08:50",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ92"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "08:50",
+          "end": "09:40",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ94"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "09:40",
+          "end": "10:30",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ96"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "10:30",
+          "end": "11:20",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ98"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "11:20",
+          "end": "13:00",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Practical",
+          "room": "CED CAD(CD119)",
+          "sourceCells": [
+            "DQ100",
+            "DQ102"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "13:50",
+          "end": "15:30",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Practical",
+          "room": "C309",
+          "sourceCells": [
+            "DQ106",
+            "DQ108"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "15:30",
+          "end": "17:10",
+          "code": "UES012",
+          "subject": "Engineering Materials",
+          "type": "Practical",
+          "room": "W/SHOP",
+          "sourceCells": [
+            "DQ110",
+            "DQ112"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "13:00",
+          "end": "13:50",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ132"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "13:50",
+          "end": "14:40",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ134"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "14:40",
+          "end": "15:30",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ136"
+          ]
+        }
+      ]
+    },
+    {
+      "lectureGroup": "1X2",
+      "tutorialGroup": "1X22",
+      "practicalBatch": "1X2B",
+      "sheet": "FIRST YEAR A",
+      "sessions": [
+        {
+          "day": "Monday",
+          "start": "11:20",
+          "end": "13:00",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Practical",
+          "room": "PL3(L010)",
+          "sourceCells": [
+            "DS16",
+            "DS18"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "08:00",
+          "end": "09:40",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Tutorial",
+          "room": "F312",
+          "sourceCells": [
+            "DS36",
+            "DS38"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "09:40",
+          "end": "10:30",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DQ40"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "10:30",
+          "end": "11:20",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DQ42"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "11:20",
+          "end": "12:10",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DQ44"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "12:10",
+          "end": "13:00",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DQ46"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "13:50",
+          "end": "15:30",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Practical",
+          "room": "G325",
+          "sourceCells": [
+            "DS50",
+            "DS52"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "08:00",
+          "end": "09:40",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Practical",
+          "room": "CED CAD(CD119)",
+          "sourceCells": [
+            "DS64",
+            "DS66"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "09:40",
+          "end": "10:30",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Tutorial",
+          "room": "E312",
+          "sourceCells": [
+            "DS68"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "10:30",
+          "end": "11:20",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Tutorial",
+          "room": "E312",
+          "sourceCells": [
+            "DS70"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "13:00",
+          "end": "13:50",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ76"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "13:50",
+          "end": "14:40",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ78"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "14:40",
+          "end": "15:30",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ80"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "08:00",
+          "end": "08:50",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ92"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "08:50",
+          "end": "09:40",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ94"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "09:40",
+          "end": "10:30",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ96"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "10:30",
+          "end": "11:20",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ98"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "13:00",
+          "end": "14:40",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Practical",
+          "room": "B109",
+          "sourceCells": [
+            "DS104",
+            "DS106"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "15:30",
+          "end": "17:10",
+          "code": "UES012",
+          "subject": "Engineering Materials",
+          "type": "Practical",
+          "room": "W/SHOP",
+          "sourceCells": [
+            "DQ110",
+            "DQ112"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "13:00",
+          "end": "13:50",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ132"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "13:50",
+          "end": "14:40",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ134"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "14:40",
+          "end": "15:30",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ136"
+          ]
+        }
+      ]
+    },
+    {
+      "lectureGroup": "1X2",
+      "tutorialGroup": "1X23",
+      "practicalBatch": "1X2C",
+      "sheet": "FIRST YEAR A",
+      "sessions": [
+        {
+          "day": "Tuesday",
+          "start": "08:00",
+          "end": "09:40",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Practical",
+          "room": "CED CAD(CD119)",
+          "sourceCells": [
+            "DU36",
+            "DU38"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "09:40",
+          "end": "10:30",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DQ40"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "10:30",
+          "end": "11:20",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DQ42"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "11:20",
+          "end": "12:10",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DQ44"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "12:10",
+          "end": "13:00",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DQ46"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "13:50",
+          "end": "15:30",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Tutorial",
+          "room": "F312",
+          "sourceCells": [
+            "DU50",
+            "DU52"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "13:00",
+          "end": "13:50",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ76"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "13:50",
+          "end": "14:40",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ78"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "14:40",
+          "end": "15:30",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ80"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "08:00",
+          "end": "08:50",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ92"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "08:50",
+          "end": "09:40",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ94"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "09:40",
+          "end": "10:30",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ96"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "10:30",
+          "end": "11:20",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ98"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "11:20",
+          "end": "13:00",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Practical",
+          "room": "G325",
+          "sourceCells": [
+            "DU100",
+            "DU102"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "13:50",
+          "end": "15:30",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Practical",
+          "room": "PL-4(L011)",
+          "sourceCells": [
+            "DU106",
+            "DU108"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "15:30",
+          "end": "17:10",
+          "code": "UES012",
+          "subject": "Engineering Materials",
+          "type": "Practical",
+          "room": "W/SHOP",
+          "sourceCells": [
+            "DQ110",
+            "DQ112"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "08:00",
+          "end": "08:50",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Tutorial",
+          "room": "E310",
+          "sourceCells": [
+            "DU120"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "08:50",
+          "end": "09:40",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Tutorial",
+          "room": "E310",
+          "sourceCells": [
+            "DU122"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "13:00",
+          "end": "13:50",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ132"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "13:50",
+          "end": "14:40",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ134"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "14:40",
+          "end": "15:30",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ136"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "15:30",
+          "end": "17:10",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Practical",
+          "room": "C309",
+          "sourceCells": [
+            "DU138",
+            "DU140"
+          ]
+        }
+      ]
+    },
+    {
+      "lectureGroup": "1X2",
+      "tutorialGroup": "1X24",
+      "practicalBatch": "1X2D",
+      "sheet": "FIRST YEAR A",
+      "sessions": [
+        {
+          "day": "Monday",
+          "start": "09:40",
+          "end": "11:20",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Tutorial",
+          "room": "F313",
+          "sourceCells": [
+            "DW12",
+            "DW14"
+          ]
+        },
+        {
+          "day": "Monday",
+          "start": "11:20",
+          "end": "13:00",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Practical",
+          "room": "G312",
+          "sourceCells": [
+            "DW16",
+            "DW18"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "09:40",
+          "end": "10:30",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DQ40"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "10:30",
+          "end": "11:20",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DQ42"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "11:20",
+          "end": "12:10",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DQ44"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "12:10",
+          "end": "13:00",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Lecture",
+          "room": "T106",
+          "sourceCells": [
+            "DQ46"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "start": "13:50",
+          "end": "15:30",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Practical",
+          "room": "C309",
+          "sourceCells": [
+            "DW50",
+            "DW52"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "13:00",
+          "end": "13:50",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ76"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "13:50",
+          "end": "14:40",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ78"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "start": "14:40",
+          "end": "15:30",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ80"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "08:00",
+          "end": "08:50",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ92"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "08:50",
+          "end": "09:40",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ94"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "09:40",
+          "end": "10:30",
+          "code": "UES102",
+          "subject": "Manufacturing Processes",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ96"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "10:30",
+          "end": "11:20",
+          "code": "UHU003",
+          "subject": "Professional Communication",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ98"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "11:20",
+          "end": "12:10",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Tutorial",
+          "room": "E312",
+          "sourceCells": [
+            "DW100"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "12:10",
+          "end": "13:00",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Tutorial",
+          "room": "E312",
+          "sourceCells": [
+            "DW102"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "start": "15:30",
+          "end": "17:10",
+          "code": "UES012",
+          "subject": "Engineering Materials",
+          "type": "Practical",
+          "room": "W/SHOP",
+          "sourceCells": [
+            "DQ110",
+            "DQ112"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "09:40",
+          "end": "11:20",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Practical",
+          "room": "PL4(L011)",
+          "sourceCells": [
+            "DW124",
+            "DW126"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "13:00",
+          "end": "13:50",
+          "code": "UPH013",
+          "subject": "Physics",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ132"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "13:50",
+          "end": "14:40",
+          "code": "UMA023",
+          "subject": "Differential Equations and Linear Algebra",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ134"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "14:40",
+          "end": "15:30",
+          "code": "UAI201",
+          "subject": "Programming Essentials for AI and ML",
+          "type": "Lecture",
+          "room": "T105",
+          "sourceCells": [
+            "DQ136"
+          ]
+        },
+        {
+          "day": "Friday",
+          "start": "15:30",
+          "end": "17:10",
+          "code": "UES101",
+          "subject": "Engineering Drawing",
+          "type": "Practical",
+          "room": "CED CAD(CD119)",
+          "sourceCells": [
+            "DW138",
+            "DW140"
+          ]
+        }
+      ]
+    },
+    {
       "lectureGroup": "1C1",
       "tutorialGroup": "1C11",
       "practicalBatch": "1C1A",

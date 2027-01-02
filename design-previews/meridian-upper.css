@@ -1,0 +1,53 @@
+/* Shared Meridian upper portion (hero, engraved clock dial, play/scrub controls) */
+*{box-sizing:border-box}
+body{margin:0;background:#e9e8df;color:#20251f;font:15px/1.4 Arial,Helvetica,sans-serif}
+main,header,footer{max-width:1180px;margin:auto;padding:16px clamp(16px,4vw,56px)}
+header,.line,.controls,.pair{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{border-bottom:1px solid #b4b8ac}
+.brand{font:italic bold 29px Georgia;letter-spacing:-2px}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:transparent;border:1px solid #9b9f93;border-radius:6px;min-height:42px;padding:6px 12px}
+.menu{font-size:23px;line-height:1}
+.micro,small,time,output{font:12px/1.5 ui-monospace,Menlo,monospace}
+h1,h2,h3,p{margin:0}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#242c2b;color:#fff9e9;border-radius:22px;padding:clamp(22px,4vw,52px);display:grid;grid-template-columns:1fr 1fr;align-items:center;margin:12px 0 14px}
+.hero:after{content:"";position:absolute;inset:12px;border:1px solid #72837a55;border-radius:13px;z-index:-1}
+.tag{display:inline-flex;align-items:center;gap:9px;color:#e7d8b0}
+.tag:before{content:"";width:8px;height:8px;border-radius:50%;background:#ffab56}
+.hero h1{font:normal clamp(36px,5vw,70px)/1 Georgia,serif;letter-spacing:-.055em;margin:14px 0}
+.loc{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:14px 0}
+.room{border:1px solid #aab7a6;border-radius:5px;padding:4px 9px}
+.count{color:#ffbd7a;font-weight:bold}
+.dial{width:min(100%,390px);aspect-ratio:1;justify-self:center}
+.dial svg{width:100%;height:100%;overflow:visible}
+.dial text{text-anchor:middle;fill:#222b27;font-family:Arial}
+.dial .clock{font:bold 30px ui-monospace,monospace;letter-spacing:-2px}
+.dial .hand{transform-origin:180px 180px}
+.controls{flex-wrap:wrap;background:#f8f7ee;border-radius:13px;padding:12px 18px}
+.controls input{flex:1;min-width:80px;accent-color:#b34a22}
+.controls button{background:#26322c;color:#fff;border:0}
+.line{margin:20px 0 8px;flex-wrap:wrap}
+.line h2{font-size:23px;letter-spacing:-1px}
+.holiday{margin:12px 0;padding:9px 12px;border-left:3px solid #ac652c;background:#f3e4c6;font-size:12px}
+.tab[aria-pressed=true],.active{background:#25322d;color:#fff}
+footer{border-top:1px solid #adb1a4;font-size:13px;color:#49584a;margin-top:24px}
+footer a{color:inherit}
+button:focus-visible,input:focus-visible{outline:3px solid #bf6028;outline-offset:3px}
+[hidden]{display:none!important}
+@media(max-width:650px){
+  .hero{grid-template-columns:1fr;gap:8px}
+  .dial{grid-row:1;width:min(63vw,235px)}
+  .hero h1{margin:6px 0;font-size:36px}
+  .loc{margin:8px 0}
+  .controls{gap:7px}
+  .controls input{order:3;flex-basis:100%}
+}
+@media(prefers-reduced-motion:no-preference){
+  .engraving{transform-origin:180px 180px;animation:wind .85s cubic-bezier(.2,.8,.2,1) both}
+  .arc{animation:trace .65s ease-out backwards;animation-delay:var(--delay)}
+  .hand{transition:transform .24s cubic-bezier(.18,.75,.26,1)}
+  .flip{animation:lift .24s ease-out}
+  @keyframes wind{from{transform:rotate(-36deg);opacity:.2}}
+  @keyframes trace{from{stroke-dasharray:0 100}}
+  @keyframes lift{from{transform:translateY(8px);opacity:.3}}
+}
