@@ -2,8 +2,8 @@ import type { Metadata, Viewport } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Daybook · Class timetable',
-  description: 'Your first-year class timetable and weighted attendance tracker.',
+  title: 'Daybook Thapar: Timetable and Attendance',
+  description: 'Unofficial student-made timetable and attendance tracker for Thapar first-year students.',
 };
 
 export const viewport: Viewport = {

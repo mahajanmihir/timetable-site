@@ -57,11 +57,14 @@
   color-scheme: light;
 }
 
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
-html, body {
+html,
+body {
   margin: 0;
   padding: 0;
   background: var(--desk);
@@ -78,7 +81,9 @@ a {
   text-decoration: none;
 }
 
-button, input, select {
+button,
+input,
+select {
   font: inherit;
   color: inherit;
 }
@@ -292,10 +297,12 @@ button {
   .desk-lead .cover {
     gap: 6px 8px;
   }
+
   .desk-lead .cover-date,
   .desk-lead .time-pill {
     font-size: 11px;
   }
+
   .desk-lead .time-pill {
     padding: 4px 8px;
   }
@@ -1687,24 +1694,30 @@ button {
     gap: 2px;
     padding-inline: 0;
   }
+
   .day-pill-btn small {
     font-size: 11px;
   }
+
   .extra-grid-2 {
     grid-template-columns: 1fr;
   }
+
   .day-tools label {
     width: 100%;
     justify-content: space-between;
   }
+
   .day-tools input[type="date"] {
     flex: 1;
     min-width: 0;
   }
+
   .summary-card {
     gap: 11px;
     padding: 13px;
   }
+
   .att-row {
     padding: 11px;
   }
@@ -1723,7 +1736,7 @@ button {
   opacity: 1;
 }
 
-.db-collapse > div {
+.db-collapse>div {
   overflow: hidden;
 }
 
@@ -1744,49 +1757,108 @@ button {
 }
 
 @keyframes db-pulse {
-  0% { transform: scale(1); opacity: 0.85; }
-  70% { transform: scale(2.4); opacity: 0; }
-  100% { transform: scale(2.4); opacity: 0; }
+  0% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+
+  70% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
 }
 
 @keyframes db-rise {
-  from { opacity: 0; transform: translateY(10px) scale(0.985); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 @keyframes db-card-pop {
-  0% { opacity: 0.35; transform: translateY(8px) scale(0.975); }
-  100% { opacity: 1; transform: translateY(0) scale(1); }
+  0% {
+    opacity: 0.35;
+    transform: translateY(8px) scale(0.975);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 @keyframes db-digit-roll {
-  from { opacity: 0; transform: translateY(60%); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(60%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @keyframes db-underline {
-  from { transform: scaleX(0) rotate(-0.6deg); }
-  to { transform: scaleX(1) rotate(-0.6deg); }
+  from {
+    transform: scaleX(0) rotate(-0.6deg);
+  }
+
+  to {
+    transform: scaleX(1) rotate(-0.6deg);
+  }
 }
 
 @keyframes db-toast-in {
-  from { opacity: 0; transform: translateY(14px) scale(0.95); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 @keyframes db-drain {
-  from { transform: scaleX(1); }
-  to { transform: scaleX(0); }
+  from {
+    transform: scaleX(1);
+  }
+
+  to {
+    transform: scaleX(0);
+  }
 }
 
 @keyframes db-sheet-up {
-  from { transform: translateY(100%); }
-  to { transform: translateY(0); }
+  from {
+    transform: translateY(100%);
+  }
+
+  to {
+    transform: translateY(0);
+  }
 }
 
 @keyframes db-fade-in {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -1798,36 +1870,47 @@ button {
     background: currentColor;
     animation: db-pulse 1.8s var(--ease) infinite;
   }
+
   .db-stagger {
     animation: db-rise 360ms var(--ease) both;
     animation-delay: calc(var(--i, 0) * 45ms);
   }
+
   .db-card-pop {
     animation: db-card-pop 340ms var(--spring) both;
   }
+
   .db-digit {
     display: inline-block;
     animation: db-digit-roll 260ms var(--spring) both;
   }
+
   .sketch-underline {
     animation: db-underline 480ms var(--ease) 120ms both;
   }
+
   .toast-pill {
     animation: db-toast-in 280ms var(--spring) both;
   }
+
   .toast-drain {
     animation: db-drain 4200ms linear forwards;
   }
+
   .sheet-backdrop {
     animation: db-fade-in 200ms ease both;
   }
+
   .sheet-panel {
     animation: db-sheet-up 340ms var(--spring) both;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
+
+  *,
+  *::before,
+  *::after {
     animation-duration: 0.01ms !important;
     animation-delay: 0ms !important;
     transition-duration: 0.01ms !important;
@@ -1835,46 +1918,145 @@ button {
 }
 
 /* Timetable spread: one reading line connects the day's sessions. */
-.timeline-title { margin: 0; font-size: clamp(22px, 3vw, 32px); letter-spacing: -.04em; }
-.timeline-sheet .livecard .dial { width: min(58%, 188px); margin: 0 auto; display: block; }
-.dial-hand { transform-origin: 180px 180px; transition: transform .5s cubic-bezier(.22,1,.36,1); }
-.timeline-sheet .desk-main { background: var(--paper); }
+.timeline-title {
+  margin: 0;
+  font-size: clamp(22px, 3vw, 32px);
+  letter-spacing: -.04em;
+}
+
+.timeline-sheet .livecard .dial {
+  width: min(58%, 188px);
+  margin: 0 auto;
+  display: block;
+}
+
+.dial-hand {
+  transform-origin: 180px 180px;
+  transition: transform .5s cubic-bezier(.22, 1, .36, 1);
+}
+
+.timeline-sheet .desk-main {
+  background: var(--paper);
+}
+
 .class-timeline {
   --time-width: 44px;
   --row-gap: 12px;
   position: relative;
   gap: 0;
 }
+
 .class-timeline::before {
-  content: ""; position: absolute;
+  content: "";
+  position: absolute;
   inset: 18px auto 22px calc(var(--time-width) + var(--row-gap) + 5px);
-  width: 2px; background: var(--rule);
+  width: 2px;
+  background: var(--rule);
 }
-.class-timeline .row-card { background: transparent; border: 0; box-shadow: none; border-radius: 8px; }
-.class-timeline .row-card.is-now { background: color-mix(in srgb, var(--subject-accent) 12%, transparent); }
-.class-timeline .row-card.is-past { opacity: .84; }
-.class-timeline .row-trigger { padding: 12px 0; gap: var(--row-gap); }
-.class-timeline .row-trigger:focus-visible { outline-offset: -3px; }
-.class-timeline .time-rail { width: var(--time-width); justify-content: flex-start; gap: 5px; }
-.class-timeline .spine { width: 12px; background: transparent; overflow: visible; }
-.class-timeline .spine-base { inset: 3px 0 auto; height: 12px; border-radius: 50%; background: var(--subject-accent); opacity: 1; }
-.class-timeline .spine-live { width: 2px; left: 5px; top: 10px; background: var(--subject-accent); }
-.class-timeline .free-gap { padding-left: calc(var(--time-width) + 2 * var(--row-gap) + 12px); }
-.class-timeline .free-gap::before,.class-timeline .free-gap::after { display:none; }
+
+.class-timeline .row-card {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  border-radius: 8px;
+}
+
+.class-timeline .row-card.is-now {
+  background: color-mix(in srgb, var(--subject-accent) 12%, transparent);
+}
+
+.class-timeline .row-card.is-past {
+  opacity: .84;
+}
+
+.class-timeline .row-trigger {
+  padding: 12px 0;
+  gap: var(--row-gap);
+}
+
+.class-timeline .row-trigger:focus-visible {
+  outline-offset: -3px;
+}
+
+.class-timeline .time-rail {
+  width: var(--time-width);
+  justify-content: flex-start;
+  gap: 5px;
+}
+
+.class-timeline .spine {
+  width: 12px;
+  background: transparent;
+  overflow: visible;
+}
+
+.class-timeline .spine-base {
+  inset: 3px 0 auto;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--subject-accent);
+  opacity: 1;
+}
+
+.class-timeline .spine-live {
+  width: 2px;
+  left: 5px;
+  top: 10px;
+  background: var(--subject-accent);
+}
+
+.class-timeline .free-gap {
+  padding-left: calc(var(--time-width) + 2 * var(--row-gap) + 12px);
+}
+
+.class-timeline .free-gap::before,
+.class-timeline .free-gap::after {
+  display: none;
+}
+
 @media (min-width: 640px) {
-  .timeline-sheet { grid-template-columns: minmax(235px,.85fr) minmax(245px,1.35fr); }
-  .timeline-sheet .desk-main { padding: clamp(12px,2vw,24px); border: 1px solid var(--rule); border-radius: 20px; }
-  .timeline-sheet .desk-main::before { display:none; }
-  .timeline-sheet .livecard .dial { width: min(88%,240px); }
+  .timeline-sheet {
+    grid-template-columns: minmax(235px, .85fr) minmax(245px, 1.35fr);
+  }
+
+  .timeline-sheet .desk-main {
+    padding: clamp(12px, 2vw, 24px);
+    border: 1px solid var(--rule);
+    border-radius: 20px;
+  }
+
+  .timeline-sheet .desk-main::before {
+    display: none;
+  }
+
+  .timeline-sheet .livecard .dial {
+    width: min(88%, 240px);
+  }
 }
+
 @media (max-width:639px) {
-  .timeline-sheet .livecard { display:grid; grid-template-columns: minmax(74px,25%) minmax(0,1fr); align-items:center; }
-  .timeline-sheet .livecard .dial { width:100%; grid-row:span 2; }
-  .timeline-sheet .livecard-mid,.timeline-sheet .live-progress { grid-column:1/-1; }
+  .timeline-sheet .livecard {
+    display: grid;
+    grid-template-columns: minmax(74px, 25%) minmax(0, 1fr);
+    align-items: center;
+  }
+
+  .timeline-sheet .livecard .dial {
+    width: 100%;
+    grid-row: span 2;
+  }
+
+  .timeline-sheet .livecard-mid,
+  .timeline-sheet .live-progress {
+    grid-column: 1/-1;
+  }
 }
 
 /* The landscape sits behind both timetable columns and stays still as the day scrolls. */
-body:has(.landscape-timetable) { isolation: isolate; }
+body:has(.landscape-timetable) {
+  isolation: isolate;
+}
+
 body:has(.landscape-timetable)::before {
   content: "";
   position: fixed;
@@ -1883,11 +2065,21 @@ body:has(.landscape-timetable)::before {
   pointer-events: none;
   background: #315a70 url("/daybook-landscape.png") center 51% / cover no-repeat;
 }
-.landscape-timetable { background: transparent; border-color: transparent; box-shadow: none; }
-.landscape-timetable .timeline-sheet::before { display: none; }
+
+.landscape-timetable {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.landscape-timetable .timeline-sheet::before {
+  display: none;
+}
+
 .landscape-timetable .desk-main {
   background: color-mix(in srgb, var(--paper) 96%, transparent);
 }
+
 @media (max-width: 639px) {
   .landscape-timetable .desk-main {
     display: flex;
@@ -1896,9 +2088,17 @@ body:has(.landscape-timetable)::before {
     padding: 14px;
     border-radius: 18px;
   }
-  .landscape-timetable .cover, .landscape-timetable .calendar-note {
+
+  .landscape-timetable .cover,
+  .landscape-timetable .calendar-note {
     background: var(--paper);
     border-radius: 14px;
     padding: 12px;
   }
+}
+
+/* Rounded lower corners on the top bar */
+.topbar {
+  border-bottom-left-radius: 24px;
+  border-bottom-right-radius: 24px;
 }
