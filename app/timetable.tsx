@@ -6,6 +6,7 @@ import {classWeight,formatUnits,type RecordItem,type Status} from '../lib/attend
 import {events,indiaDate,shiftDate,weekday} from '../lib/calendar';
 import {removeRecord,saveRecord} from './attendance/actions';
 import BatchSwitcher,{BATCH_EVENT,savedBatch,type BatchOption} from './batch-switcher';
+import {subjectColor} from './subject-color';
 import BottomNav from './bottom-nav';
 import HolidayNotice from './holiday-notice';
 import NowNext, {type Session} from './now-next';
@@ -142,7 +143,7 @@ export default function Timetable({batches,timezone,records,author}:{
   function renderRows(sessions: Session[], day: string, animate: boolean) {
     const isTodaySection = !week && day === today;
     return (
-      <div className="rows-stack">
+      <div className="rows-stack class-timeline">
         {sessions.map((s, sIdx) => {
           const startM = toMinutes(s.start);
           const endM = toMinutes(s.end);
@@ -162,14 +163,14 @@ export default function Timetable({batches,timezone,records,author}:{
 
           return (
             <div key={rowKey} className="rows-stack">
-              {gap >= 45 && (
+              {gap > 0 && (
                 <div className="free-gap">
                   <span>Free · {formatGap(gap)}</span>
                 </div>
               )}
               <article
                 className={`row-card ${s.type.toLowerCase()}${isDouble ? ' is-double' : ''}${isNow ? ' is-now' : ''}${isPast ? ' is-past' : ''}${isOpen ? ' is-open' : ''}${animate ? ' db-stagger' : ''}`}
-                style={animate ? {'--i': sIdx + 1} as CSSProperties : undefined}
+                style={{'--i': sIdx, '--subject-accent': subjectColor(s.code)} as CSSProperties}
               >
                 <button
                   type="button"
@@ -204,7 +205,7 @@ export default function Timetable({batches,timezone,records,author}:{
                     </div>
                   </div>
                 </button>
-                <div className="db-collapse" data-open={isOpen}>
+                <div className="db-collapse" data-open={isOpen} inert={!isOpen}>
                   <div>
                     <div className="row-drawer">
                       <span>
@@ -251,7 +252,7 @@ export default function Timetable({batches,timezone,records,author}:{
         </div>
       </header>
 
-      <main className="sheet">
+      <main className="sheet timeline-sheet">
         <div className="desk-lead">
           <section className="cover">
             <div>
@@ -273,6 +274,7 @@ export default function Timetable({batches,timezone,records,author}:{
         </div>
 
         <div className="desk-main">
+        {batch && <h2 className="timeline-title">Class timeline</h2>}
         {!batch && (
           <div className="empty">
             <span>Pick your batch from the chip in the top bar to see today and the week.</span>

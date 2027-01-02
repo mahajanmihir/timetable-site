@@ -1,4 +1,5 @@
 import type {CSSProperties} from 'react';
+import {Dial} from './meridian';
 import {MapPin} from 'lucide-react';
 import {events,shiftDate} from '../lib/calendar';
 import {subjectTheme} from './subject-color';
@@ -64,6 +65,7 @@ export default function NowNext({sessions, day, time, date}: {
       className={`livecard db-card-pop${isNow ? ' is-now' : ''}`}
       style={cardVars}
     >
+      <Dial day={day} minute={minute} sessions={sessions.filter(s => s.day === day)}/>
       <div className="livecard-top">
         <strong className="live-label">
           <span className="live-dot" aria-hidden="true"/>

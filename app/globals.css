@@ -1833,3 +1833,42 @@ button {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Timetable spread: one reading line connects the day's sessions. */
+.timeline-title { margin: 0; font-size: clamp(22px, 3vw, 32px); letter-spacing: -.04em; }
+.timeline-sheet .livecard .dial { width: min(58%, 188px); margin: 0 auto; display: block; }
+.dial-hand { transform-origin: 180px 180px; transition: transform .5s cubic-bezier(.22,1,.36,1); }
+.timeline-sheet .desk-main { background: var(--paper); }
+.class-timeline {
+  --time-width: 44px;
+  --row-gap: 12px;
+  position: relative;
+  gap: 0;
+}
+.class-timeline::before {
+  content: ""; position: absolute;
+  inset: 18px auto 22px calc(var(--time-width) + var(--row-gap) + 5px);
+  width: 2px; background: var(--rule);
+}
+.class-timeline .row-card { background: transparent; border: 0; box-shadow: none; border-radius: 8px; }
+.class-timeline .row-card.is-now { background: color-mix(in srgb, var(--subject-accent) 12%, transparent); }
+.class-timeline .row-card.is-past { opacity: .84; }
+.class-timeline .row-trigger { padding: 12px 0; gap: var(--row-gap); }
+.class-timeline .row-trigger:focus-visible { outline-offset: -3px; }
+.class-timeline .time-rail { width: var(--time-width); justify-content: flex-start; gap: 5px; }
+.class-timeline .spine { width: 12px; background: transparent; overflow: visible; }
+.class-timeline .spine-base { inset: 3px 0 auto; height: 12px; border-radius: 50%; background: var(--subject-accent); opacity: 1; }
+.class-timeline .spine-live { width: 2px; left: 5px; top: 10px; background: var(--subject-accent); }
+.class-timeline .free-gap { padding-left: calc(var(--time-width) + 2 * var(--row-gap) + 12px); }
+.class-timeline .free-gap::before,.class-timeline .free-gap::after { display:none; }
+@media (min-width: 640px) {
+  .timeline-sheet { grid-template-columns: minmax(235px,.85fr) minmax(245px,1.35fr); }
+  .timeline-sheet .desk-main { padding: clamp(12px,2vw,24px); border: 1px solid var(--rule); border-radius: 20px; }
+  .timeline-sheet .desk-main::before { display:none; }
+  .timeline-sheet .livecard .dial { width: min(88%,240px); }
+}
+@media (max-width:639px) {
+  .timeline-sheet .livecard { display:grid; grid-template-columns: minmax(74px,25%) minmax(0,1fr); align-items:center; }
+  .timeline-sheet .livecard .dial { width:100%; grid-row:span 2; }
+  .timeline-sheet .livecard-mid,.timeline-sheet .live-progress { grid-column:1/-1; }
+}

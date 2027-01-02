@@ -18,56 +18,56 @@ const accent = '#f4b164';
 // shade for each subject so you can tell at a glance what class is running.
 const themes: Record<string, SubjectTheme> = {
   UCB009: {
-    swatch: '#236b58',
+    swatch: '#ba7840',
     liveBg: '#1f2e27', // Chemistry — sample green
     liveInk: ink,
     liveMuted: '#b7c6b9',
     liveAccent: accent,
   },
   UEN008: {
-    swatch: '#2c8c7e',
+    swatch: '#56846e',
     liveBg: '#153b35', // Energy and Environment — deep spruce
     liveInk: ink,
     liveMuted: '#afd0c9',
     liveAccent: accent,
   },
   UES013: {
-    swatch: '#2f7a5b',
+    swatch: '#727db2',
     liveBg: '#1b3a2d', // Electrical & Electronics — forest green
     liveInk: ink,
     liveMuted: '#b7d0c2',
     liveAccent: accent,
   },
   UES103: {
-    swatch: '#2a7554',
+    swatch: '#a66581',
     liveBg: '#163d27', // Programming — emerald green
     liveInk: ink,
     liveMuted: '#b3d1bf',
     liveAccent: accent,
   },
   UMA022: {
-    swatch: '#6c8435',
+    swatch: '#978038',
     liveBg: '#2c3c22', // Calculus — olive green
     liveInk: ink,
     liveMuted: '#cbd4b5',
     liveAccent: accent,
   },
   UES101: {
-    swatch: '#2e7469',
+    swatch: '#497ba0',
     liveBg: '#1a3b38', // Engineering Drawing — teal green
     liveInk: ink,
     liveMuted: '#b2d1cc',
     liveAccent: accent,
   },
   UMA023: {
-    swatch: '#7c8a38',
+    swatch: '#8977aa',
     liveBg: '#303d20', // Differential Equations — moss green
     liveInk: ink,
     liveMuted: '#d0d6b4',
     liveAccent: accent,
   },
   UES102: {
-    swatch: '#447a3c',
+    swatch: '#9c6653',
     liveBg: '#243a22', // Manufacturing — pine green
     liveInk: ink,
     liveMuted: '#c2d3b8',
