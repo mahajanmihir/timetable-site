@@ -1872,3 +1872,33 @@ button {
   .timeline-sheet .livecard .dial { width:100%; grid-row:span 2; }
   .timeline-sheet .livecard-mid,.timeline-sheet .live-progress { grid-column:1/-1; }
 }
+
+/* The landscape sits behind both timetable columns and stays still as the day scrolls. */
+body:has(.landscape-timetable) { isolation: isolate; }
+body:has(.landscape-timetable)::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: #315a70 url("/daybook-landscape.png") center 51% / cover no-repeat;
+}
+.landscape-timetable { background: transparent; border-color: transparent; box-shadow: none; }
+.landscape-timetable .timeline-sheet::before { display: none; }
+.landscape-timetable .desk-main {
+  background: color-mix(in srgb, var(--paper) 96%, transparent);
+}
+@media (max-width: 639px) {
+  .landscape-timetable .desk-main {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px;
+    border-radius: 18px;
+  }
+  .landscape-timetable .cover, .landscape-timetable .calendar-note {
+    background: var(--paper);
+    border-radius: 14px;
+    padding: 12px;
+  }
+}

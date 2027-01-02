@@ -240,7 +240,7 @@ export default function Timetable({batches,timezone,records,author}:{
   const focusClosure = focusDate ? events[focusDate] : null;
 
   return (
-    <div className="app-shell">
+    <div className="app-shell landscape-timetable">
       <header className="topbar">
         <Link href="/" className="brand">
           <span className="brand-badge" aria-hidden="true"><NotebookPen size={16}/></span>
